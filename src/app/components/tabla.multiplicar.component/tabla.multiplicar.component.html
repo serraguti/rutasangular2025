@@ -1,0 +1,21 @@
+<div>
+    <h1 style="color:blue">
+        Tabla multiplicar routing {{numero}}
+    </h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Operación</th>
+                <th>Resultado</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for (num of numerosTabla; track num; let i = $index){
+                <tr>
+                    <td>{{numero}} * {{ i + 1}}</td>
+                    <td>{{ num }}</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
